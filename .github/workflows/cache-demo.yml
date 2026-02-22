@@ -20,7 +20,7 @@ jobs:
           key: cache-c14427f
 
       - name: prime-cache-c14427f
-        run: echo "Cache hit: ${{ steps.cache-step.outputs.cache-hit }}"
+        run: echo 'Cache hit: ${{ steps.cache-step.outputs.cache-hit }}'
 
       - name: Create dummy cached content
         if: steps.cache-step.outputs.cache-hit != 'true'
